@@ -1,13 +1,8 @@
-<h1 align="center">Moshe Cohen</h1>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=600&amp;size=21&amp;pause=1800&amp;color=4493F8&amp;center=true&amp;vCenter=true&amp;width=740&amp;height=58&amp;lines=Full-Stack+Developer;Software+Architecture;R%26D+Team+Leadership" alt="Full-Stack Developer · Software Architecture · R&amp;D Team Leadership" width="740" />
-</p>
-<p align="center">
-  <a href="https://linkedin.com/in/moshe-cohen-07680b2b0"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  &nbsp; <a href="#03--selected-work">Selected work</a> &nbsp;·&nbsp; <a href="#02--tech--tools">Tech &amp; tools</a>
-</p>
+<picture>
+  <img src="./assets/typographic-header.svg" alt="Moshe Cohen — Full-Stack Developer &amp; R&amp;D Team Lead" width="100%" />
+</picture>
 
----
+[LinkedIn](https://linkedin.com/in/moshe-cohen-07680b2b0) · [Technical toolkit](#02--tech--tools) · [Selected work](#03--selected-work)
 
 ## 01 / whoami
 
@@ -71,26 +66,20 @@ Google Gemini SDK · Tesseract OCR · PyMuPDF · Playwright · Vitest · pytest 
 
 ## 03 / selected work
 
-<table>
-<tr>
-<td width="145" align="center" valign="middle">
-<a href="https://github.com/moshecc/Recipe-Management-Formulation-Platform"><img src="./assets/my-recipe-book-logo.png" alt="My Recipe Book logo" width="132" /></a>
-</td>
-<td valign="top">
+<a href="https://github.com/moshecc/Recipe-Management-Formulation-Platform"><img align="right" src="./assets/my-recipe-book-logo.png" alt="My Recipe Book logo" width="132" /></a>
 
 ### My Recipe Book
 
-**Recipe Management & Formulation Platform**
+*Recipe Management & Formulation Platform*
 
 A responsive application to create, organize and discover recipes, with authentication, cloud storage, image uploads and external API integrations.
 
-`React` · `Firebase` · `Material UI`
+**Built with** React · Firebase · Material UI
 
-[View source](https://github.com/moshecc/Recipe-Management-Formulation-Platform) · [Open application](https://fascinating-parfait-964ca2.netlify.app/main)
+<a href="https://fascinating-parfait-964ca2.netlify.app/main"><img alt="Open application" src="https://img.shields.io/badge/Open%20application-0969DA?style=flat-square&amp;logo=netlify&amp;logoColor=white" /></a>
+<a href="https://github.com/moshecc/Recipe-Management-Formulation-Platform"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-24292F?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
 
-</td>
-</tr>
-</table>
+---
 
 ## 04 / education
 
