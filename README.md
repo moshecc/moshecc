@@ -1,24 +1,36 @@
-<p align="center"><sub>ENGINEERING JOURNAL &nbsp; / &nbsp; MOSHECC &nbsp; / &nbsp; SELECTED WORK</sub></p>
-
-<h1 align="center">Moshe Cohen</h1>
-
-<p align="center"><strong>FULL-STACK DEVELOPER &nbsp; · &nbsp; R&amp;D TEAM LEAD</strong></p>
-
----
+<p align="center"><sub>BUILDER’S WORKBENCH / MOSHECC</sub></p>
 
 <p align="center">
-  Software architecture &nbsp; / &nbsp; Product development &nbsp; / &nbsp; Technical leadership
+  <a href="https://github.com/moshecc"><img src="https://www.gitskins.com/api/section/hero?theme=github-dark&amp;username=moshecc" alt="Moshe Cohen — Full-Stack Developer &amp; R&amp;D Team Lead" width="100%" /></a>
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/moshe-cohen-07680b2b0">LinkedIn</a>
-  &nbsp; · &nbsp; <a href="#featured-work">Featured work</a>
-  &nbsp; · &nbsp; <a href="#tech--tools">Tech &amp; tools</a>
-</p>
+<h2 align="center">A small city of things I build.</h2>
 
----
+<p align="center">Full-Stack Developer · Software Architecture · R&amp;D Team Leadership</p>
 
-## Featured work
+<p align="center"><a href="https://linkedin.com/in/moshe-cohen-07680b2b0">LinkedIn</a> · <a href="#02--project-district">Projects</a> · <a href="#03--tools-of-the-trade">Tools</a></p>
+
+## 01 / Open the workshop
+
+```typescript
+const moshe = {
+  role: "Full-Stack Developer",
+  background: "R&D Team Lead",
+  core: ["React", "Node.js", "MongoDB"],
+  focus: ["System Architecture", "Product Delivery", "Security"],
+};
+```
+
+Nearly **5 years of experience** designing, developing and delivering secure, scalable web systems, including leading a full-stack development team.
+
+My work spans learning management systems (LMS), content management systems (CMS), real-time dashboards and internal operational platforms with strict information-security requirements.
+
+- **Engineering:** frontend, backend, APIs, databases, integrations and maintainable architecture.
+- **Leadership:** mentoring, workload planning, task allocation and delivery ownership.
+- **Product:** requirements analysis, stakeholder coordination, implementation and production support.
+- **Infrastructure:** Docker, OpenShift, GitLab CI/CD, multi-environment deployments, troubleshooting and ongoing maintenance.
+
+## 02 / Project district
 
 <table>
 <tr>
@@ -41,55 +53,7 @@ A responsive application to create, organize and discover recipes, with authenti
 </tr>
 </table>
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**01 / Build**
-
-Web applications, APIs, databases and integrations.
-
-</td>
-<td width="33%" valign="top">
-
-**02 / Design**
-
-Software architecture, secure systems and product development.
-
-</td>
-<td width="33%" valign="top">
-
-**03 / Deliver**
-
-Technical leadership, CI/CD and production maintenance.
-
-</td>
-</tr>
-</table>
-
----
-
-## Who I am
-
-```typescript
-const moshe = {
-  role: "Full-Stack Developer",
-  background: "R&D Team Lead",
-  core: ["React", "Node.js", "MongoDB"],
-  focus: ["System Architecture", "Product Delivery", "Security"],
-};
-```
-
-Nearly **5 years of experience** designing, developing and delivering secure, scalable web systems, including leading a full-stack development team.
-
-My work spans learning management systems (LMS), content management systems (CMS), real-time dashboards and internal operational platforms with strict information-security requirements.
-
-- **Engineering:** frontend, backend, APIs, databases, integrations and maintainable architecture.
-- **Leadership:** mentoring, workload planning, task allocation and delivery ownership.
-- **Product:** requirements analysis, stakeholder coordination, implementation and production support.
-- **Infrastructure:** Docker, OpenShift, GitLab CI/CD, multi-environment deployments, troubleshooting and ongoing maintenance.
-
-## Tech & tools
+## 03 / Tools of the trade
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,py,java,cs,dart&amp;theme=dark&amp;perline=12" alt="Languages" height="38" />
@@ -129,8 +93,13 @@ Docker · OpenShift · GitLab CI/CD · GitHub Actions · Linux · Git · Render 
 
 Google Gemini SDK · Tesseract OCR · PyMuPDF · Playwright · Vitest · pytest · JUnit 5
 
+## 04 / The daily building blocks
 
----
+<p align="center">
+  <a href="https://github.com/moshecc#js-contribution-activity"><img src="https://www.gitskins.com/api/section/heatmap?theme=github-dark&amp;username=moshecc" alt="GitHub contribution calendar — view actual activity" width="100%" /></a>
+</p>
+
+[Explore GitHub activity](https://github.com/moshecc#js-contribution-activity)
 
 ## Education
 
@@ -141,4 +110,4 @@ ORT Singalovski, Tel Aviv
 
 [LinkedIn](https://linkedin.com/in/moshe-cohen-07680b2b0) · [GitHub activity](https://github.com/moshecc#js-contribution-activity)
 
-<p align="center"><sub>Layout adapted from <a href="https://www.gitskins.com/templates/front-page">Front Page</a> by GitSkins.</sub></p>
+<p align="center"><sub>Adapted from <a href="https://www.gitskins.com/templates/community-builder-s-workbench-city-edition-9udn">Builder’s Workbench — City Edition</a> by @pengusto on GitSkins.</sub></p>
