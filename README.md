@@ -1,14 +1,15 @@
-<h1 align="center">Hey, I'm Moshe Cohen</h1>
+# `moshecc@github:~$`
 
-<p align="center">
-  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Pixel-art developer workspace — Creative Dev template" width="100%" />
-</p>
+```console
+$ whoami
+Moshe Cohen
 
-<p align="center"><strong>Full-Stack Developer · Software Architecture · R&amp;D Team Leadership</strong></p>
-<p align="center">
-  <a href="https://linkedin.com/in/moshe-cohen-07680b2b0"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  &nbsp; <a href="#03--selected-work">Projects</a> · <a href="#02--tech--tools">Tech &amp; tools</a>
-</p>
+$ cat role.txt
+Full-Stack Developer | R&D Team Lead
+Software Architecture | Product Delivery
+```
+
+[LinkedIn](https://linkedin.com/in/moshe-cohen-07680b2b0) · [Tech & tools](#02--tech--tools) · [Selected work](#03--selected-work)
 
 ---
 
@@ -74,19 +75,21 @@ Google Gemini SDK · Tesseract OCR · PyMuPDF · Playwright · Vitest · pytest 
 
 ## 03 / selected work
 
+<p align="center">
+  <a href="https://github.com/moshecc/Recipe-Management-Formulation-Platform">
+    <img src="./assets/recipe-logo-contrast.png" alt="My Recipe Book — original logo on opaque white background" width="210" height="174" />
+  </a>
+</p>
+
 ### My Recipe Book
 
-<a href="https://github.com/moshecc/Recipe-Management-Formulation-Platform"><img align="left" src="./assets/recipe-logo-light.png" alt="My Recipe Book" width="120" /></a>
-
-**Recipe management & formulation platform**
+Recipe management & formulation platform.
 
 Create, organize and discover recipes in a responsive application with authentication, cloud storage, image uploads and external API integrations.
 
 `React` · `Firebase` · `Material UI`
 
-[View application](https://fascinating-parfait-964ca2.netlify.app/main) · [Source code](https://github.com/moshecc/Recipe-Management-Formulation-Platform)
-
-<br clear="all" />
+[Open application](https://fascinating-parfait-964ca2.netlify.app/main) · [Source code](https://github.com/moshecc/Recipe-Management-Formulation-Platform)
 
 ---
 
@@ -99,4 +102,4 @@ ORT Singalovski, Tel Aviv
 
 [LinkedIn](https://linkedin.com/in/moshe-cohen-07680b2b0) · [GitHub activity](https://github.com/moshecc#js-contribution-activity)
 
-<!-- Header adapted from creative dev by @himanshu201031 on GitSkins: https://www.gitskins.com/templates/community-creative-dev-rt3x. The whoami section is retained from Not Your Average README. -->
+<!-- Header inspired by GitSkins Plain Terminal: https://www.gitskins.com/templates/plain-terminal. whoami adapted from Not Your Average README. -->
