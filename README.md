@@ -1,12 +1,11 @@
-# Moshe Cohen
+<p align="center">
+  <img src="./assets/neon-shift-header.svg" alt="Moshe Cohen — Full-Stack Developer &amp; R&amp;D Team Lead. Software architecture, product delivery and engineering leadership." width="100%" />
+</p>
 
-**Full-Stack Developer & R&D Team Lead**
-
-Software architecture · Full-stack development · Technical leadership
-
-<a href="https://linkedin.com/in/moshe-cohen-07680b2b0"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" /></a>
-
----
+<p align="center">
+  <a href="https://linkedin.com/in/moshe-cohen-07680b2b0"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <a href="#selected-work"><img alt="Selected work" src="https://img.shields.io/badge/Selected%20work-242B45?style=for-the-badge&amp;logo=github&amp;logoColor=C8B5FF" /></a>
+</p>
 
 ## About
 
@@ -16,7 +15,14 @@ My background combines hands-on development with responsibility for architecture
 
 I've worked on learning and content management systems, real-time dashboards and internal operational platforms, including systems with strict information-security requirements.
 
-## Technical stack
+## Technology map
+
+<p align="center">
+  <img src="./assets/neon-shift-stack.svg" alt="Technology map: languages, frontend, backend, databases and cloud, infrastructure, AI, OCR and testing. Detailed technology list below." width="100%" />
+</p>
+
+<details>
+<summary><strong>Explore the full technology stack</strong> — core technologies and additional project experience</summary>
 
 ### Core technologies
 
@@ -77,15 +83,13 @@ Technologies used across personal projects, prototypes and technical assignments
   <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-24292F?style=flat-square&amp;logo=cloudflare&amp;logoColor=F38020" />
 </p>
 
-## Engineering experience
-
-- **Full-stack engineering** — responsive interfaces, APIs, databases, authentication and integrations.
-- **Software architecture** — maintainable systems and multi-environment deployment frameworks.
-- **Technical leadership** — team leadership, mentoring, workload planning, task allocation and delivery ownership.
-- **Product delivery** — requirements analysis, stakeholder coordination, implementation and production support.
-- **Infrastructure & security** — containerized deployments, CI/CD, troubleshooting and operation under strict information-security requirements.
+</details>
 
 ## Selected work
+
+<a href="https://github.com/moshecc/Recipe-Management-Formulation-Platform">
+  <img src="./assets/neon-shift-project.svg" alt="Recipe Management and Formulation Platform — React, Firebase and Material UI" width="100%" />
+</a>
 
 ### [Recipe Management & Formulation Platform](https://github.com/moshecc/Recipe-Management-Formulation-Platform)
 
@@ -94,6 +98,14 @@ A responsive recipe management application with authentication, cloud storage, i
 `React` · `Firebase` · `Material UI`
 
 [Source code](https://github.com/moshecc/Recipe-Management-Formulation-Platform) · [Application](https://fascinating-parfait-964ca2.netlify.app/main)
+
+## Engineering experience
+
+- **Full-stack engineering** — responsive interfaces, APIs, databases, authentication and integrations.
+- **Software architecture** — maintainable systems and multi-environment deployment frameworks.
+- **Technical leadership** — team leadership, mentoring, workload planning, task allocation and delivery ownership.
+- **Product delivery** — requirements analysis, stakeholder coordination, implementation and production support.
+- **Infrastructure & security** — containerized deployments, CI/CD, troubleshooting and operation under strict information-security requirements.
 
 ## Education
 
@@ -106,3 +118,4 @@ ORT Singalovski, Tel Aviv
 
 [Contribution history](https://github.com/moshecc#js-contribution-activity) · [GitHub statistics](https://github-readme-stats.vercel.app/api?username=moshecc&show_icons=true&include_all_commits=true&count_private=true) · [Contribution streak](https://streak-stats.demolab.com/?user=moshecc)
 
+<sub>Visual direction inspired by <a href="https://www.gitskins.com/templates/community-neon-shift-ox1c">neon Shift</a> on GitSkins by @codely-ds; custom artwork and content.</sub>
