@@ -1,20 +1,27 @@
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109029181%3Fv%3D4&amp;theme=github-dark&amp;username=moshecc" alt="Moshe Cohen | Full-Stack Developer &amp; R&amp;D Team Lead" width="100%" />
-</p>
+<table>
+<tr>
+<td valign="middle" width="75%">
 
-<h1 align="center">Moshe Cohen</h1>
-<p align="center"><strong>Full-Stack Developer &amp; R&amp;D Team Lead</strong><br/>
-Software architecture · Product development · Technical leadership</p>
-<p align="center">
-  <a href="https://linkedin.com/in/moshe-cohen-07680b2b0"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="#selected-work"><img src="https://img.shields.io/badge/Selected_Work-24292f?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Selected work" /></a>
-</p>
+# Moshe Cohen
 
-## Professional profile
+### Full-Stack Developer & R&D Team Lead
+
+I design, build and maintain web applications and operational systems — from requirements to production.
+
+[LinkedIn](https://linkedin.com/in/moshe-cohen-07680b2b0) · [Selected work](#selected-work) · [Technical toolkit](#technical-toolkit)
+
+</td>
+<td width="25%" align="center" valign="middle">
+<img src="https://avatars.githubusercontent.com/u/109029181?v=4" alt="GitHub profile avatar" width="140" />
+</td>
+</tr>
+</table>
+
+## Professional background
 
 Full-stack developer with nearly **5 years of experience** designing, developing and delivering secure, scalable operational web systems with React and Node.js, including experience leading a full-stack development team.
 
-I build software from requirements and architecture through implementation, deployment and ongoing maintenance. My professional background includes learning management systems (LMS), content management systems (CMS), real-time dashboards and internal operational platforms with strict information-security requirements.
+My background includes learning management systems (LMS), content management systems (CMS), real-time dashboards and internal operational platforms with strict information-security requirements.
 
 <table>
 <tr>
@@ -24,16 +31,24 @@ I build software from requirements and architecture through implementation, depl
 
 Web applications, APIs, databases and integrations.
 
+</td>
+<td width="50%" valign="top">
+
 **Software architecture**
 
 Maintainable systems and multi-environment deployment frameworks.
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td valign="top">
 
 **Technical leadership**
 
 Mentoring, workload planning, task allocation and delivery ownership.
+
+</td>
+<td valign="top">
 
 **Product delivery**
 
@@ -44,7 +59,7 @@ Requirements analysis, stakeholder coordination, implementation and production s
 <tr>
 <td colspan="2">
 
-**Infrastructure & security** — Docker, OpenShift, GitLab CI/CD, containerized deployments, troubleshooting and maintenance.
+**Infrastructure & security** — Docker, OpenShift, GitLab CI/CD, containerized deployments, troubleshooting and ongoing maintenance.
 
 </td>
 </tr>
@@ -54,24 +69,26 @@ Requirements analysis, stakeholder coordination, implementation and production s
 
 <table>
 <tr>
-<td width="125" align="center" valign="middle">
-<a href="https://github.com/moshecc/Recipe-Management-Formulation-Platform"><img src="https://raw.githubusercontent.com/moshecc/Recipe-Management-Formulation-Platform/main/assets/logo.webp" alt="Recipe Management Platform logo" width="110" /></a>
+<td width="150" align="center" valign="middle">
+<a href="https://github.com/moshecc/Recipe-Management-Formulation-Platform"><img src="./assets/my-recipe-book-logo.png" alt="My Recipe Book logo" width="132" /></a>
 </td>
 <td valign="top">
 
-**[Recipe Management & Formulation Platform](https://github.com/moshecc/Recipe-Management-Formulation-Platform)**
+### My Recipe Book
 
-A responsive application for creating, organizing and discovering recipes, with authentication, cloud storage, image uploads and external API integrations.
+Recipe Management & Formulation Platform
+
+A responsive web application for creating, organizing and discovering recipes, featuring authentication, cloud storage, image uploads and external API integrations.
 
 `React` · `Firebase` · `Material UI`
 
-[Source code](https://github.com/moshecc/Recipe-Management-Formulation-Platform) · [Application](https://fascinating-parfait-964ca2.netlify.app/main)
+[View project](https://github.com/moshecc/Recipe-Management-Formulation-Platform) · [Open application](https://fascinating-parfait-964ca2.netlify.app/main)
 
 </td>
 </tr>
 </table>
 
-## Platform toolkit
+## Technical toolkit
 
 My core stack is **React, JavaScript, Node.js, Express and MongoDB**. The toolkit below also includes technologies I've used in additional projects, prototypes and technical assignments.
 
@@ -124,27 +141,13 @@ Docker · OpenShift · GitLab CI/CD · GitHub Actions · Linux · Git · Render 
 
 Google Gemini SDK · Tesseract OCR · PyMuPDF · Playwright · Vitest · pytest · JUnit 5
 
-## Engineering activity
-
-<p align="center">
-  <a href="https://github.com/moshecc#js-contribution-activity"><img src="https://www.gitskins.com/api/section/heatmap?theme=github-dark&amp;username=moshecc" alt="GitHub contribution activity" width="100%" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/moshecc"><img src="https://www.gitskins.com/api/section/stats?avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109029181%3Fv%3D4&amp;theme=github-dark&amp;username=moshecc" alt="GitHub activity and statistics" width="100%" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/moshecc#js-contribution-activity">Contribution history</a> · <a href="https://github-readme-stats.vercel.app/api?username=moshecc&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true">GitHub statistics</a> · <a href="https://streak-stats.demolab.com/?user=moshecc">Contribution streak</a>
-</p>
-
 ## Education
 
 **Practical Software Engineering**  
 ORT Singalovski, Tel Aviv
 
-## Contact
+---
 
-[Connect on LinkedIn](https://linkedin.com/in/moshe-cohen-07680b2b0)
+[LinkedIn](https://linkedin.com/in/moshe-cohen-07680b2b0) · [GitHub contribution history](https://github.com/moshecc#js-contribution-activity)
 
-<sub>Adapted from the <a href="https://www.gitskins.com/templates/devops">DevOps</a> README template by GitSkins, using its original hosted visuals.</sub>
+<!-- Layout adapted from GitSkins Recruiter-ready: https://www.gitskins.com/templates/recruiter. -->
