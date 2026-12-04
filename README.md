@@ -1,15 +1,18 @@
-# `moshecc@github:~$`
+<h1 align="center">Hey, I'm Moshe.</h1>
 
-```console
-$ whoami
-Moshe Cohen
+<p align="center">
+  <strong>Moshe Cohen · Full-Stack Developer &amp; R&amp;D Team Lead</strong>
+</p>
 
-$ cat role.txt
-Full-Stack Developer | R&D Team Lead
-Software Architecture | Product Delivery
-```
+<p align="center">
+  I build web applications, design systems and lead software development.
+</p>
 
-[LinkedIn](https://linkedin.com/in/moshe-cohen-07680b2b0) · [Tech & tools](#02--tech--tools) · [Selected work](#03--selected-work)
+<p align="center">
+  <a href="https://linkedin.com/in/moshe-cohen-07680b2b0"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  &nbsp;·&nbsp; <a href="#02--tech--tools">Tech &amp; tools</a>
+  &nbsp;·&nbsp; <a href="#03--selected-work">Selected work</a>
+</p>
 
 ---
 
