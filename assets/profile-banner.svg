@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+<title id="title">Moshe Cohen — Full-stack developer</title><desc id="desc">Minimal dark navy banner with a teal accent and abstract technical linework.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111e2c"/><stop offset="1" stop-color="#0b141f"/></linearGradient><clipPath id="clip"><rect width="1000" height="250" rx="14"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="1000" height="250" fill="url(#bg)"/>
+<g fill="none" stroke="#78b8b2" stroke-opacity=".15"><path d="M740 0v250M790 0v250M840 0v250M890 0v250M940 0v250M690 50h310M690 100h310M690 150h310M690 200h310"/><path d="M690 250 940 0M790 250 1000 40M890 250 1000 140" stroke-opacity=".09"/></g>
+<path d="M754 185h58v-65h60V65h65" stroke="#70d5c3" stroke-width="2" fill="none" opacity=".8"/><g fill="#70d5c3"><circle cx="754" cy="185" r="4"/><circle cx="812" cy="120" r="4"/><circle cx="872" cy="65" r="4"/><circle cx="937" cy="65" r="4"/></g>
+<rect x="47" y="46" width="4" height="154" rx="2" fill="#70d5c3"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="74" y="69" fill="#70d5c3" font-size="16" letter-spacing="3">SOFTWARE ENGINEERING</text><text x="71" y="136" fill="#f3f6fa" font-size="60" font-weight="700" letter-spacing="-2">Moshe Cohen</text><text x="75" y="174" fill="#c6d2de" font-size="23">Full-stack developer</text><text x="75" y="211" fill="#a2b3c4" font-size="17">Web applications · Backend systems · Product development</text></g></g></svg>
