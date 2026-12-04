@@ -1,22 +1,75 @@
-<h1 align="center">Hey, I'm Moshe.</h1>
+<p align="center"><sub>ENGINEERING JOURNAL &nbsp; / &nbsp; MOSHECC &nbsp; / &nbsp; SELECTED WORK</sub></p>
+
+<h1 align="center">Moshe Cohen</h1>
+
+<p align="center"><strong>FULL-STACK DEVELOPER &nbsp; · &nbsp; R&amp;D TEAM LEAD</strong></p>
+
+---
 
 <p align="center">
-  <strong>Moshe Cohen · Full-Stack Developer &amp; R&amp;D Team Lead</strong>
+  Software architecture &nbsp; / &nbsp; Product development &nbsp; / &nbsp; Technical leadership
 </p>
 
 <p align="center">
-  I build web applications, design systems and lead software development.
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/moshe-cohen-07680b2b0"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  &nbsp;·&nbsp; <a href="#02--tech--tools">Tech &amp; tools</a>
-  &nbsp;·&nbsp; <a href="#03--selected-work">Selected work</a>
+  <a href="https://linkedin.com/in/moshe-cohen-07680b2b0">LinkedIn</a>
+  &nbsp; · &nbsp; <a href="#featured-work">Featured work</a>
+  &nbsp; · &nbsp; <a href="#tech--tools">Tech &amp; tools</a>
 </p>
 
 ---
 
-## 01 / whoami
+## Featured work
+
+<table>
+<tr>
+<td width="32%" align="center" valign="middle">
+<a href="https://github.com/moshecc/Recipe-Management-Formulation-Platform"><img src="./assets/recipe-logo-contrast.png" alt="My Recipe Book logo on a white background" width="210" /></a>
+</td>
+<td width="68%" valign="top">
+
+### My Recipe Book
+
+*Recipe management & formulation platform.*
+
+A responsive application to create, organize and discover recipes, with authentication, cloud storage, image uploads and external API integrations.
+
+**React · Firebase · Material UI**
+
+[Live application](https://fascinating-parfait-964ca2.netlify.app/main) · [Source code](https://github.com/moshecc/Recipe-Management-Formulation-Platform)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**01 / Build**
+
+Web applications, APIs, databases and integrations.
+
+</td>
+<td width="33%" valign="top">
+
+**02 / Design**
+
+Software architecture, secure systems and product development.
+
+</td>
+<td width="33%" valign="top">
+
+**03 / Deliver**
+
+Technical leadership, CI/CD and production maintenance.
+
+</td>
+</tr>
+</table>
+
+---
+
+## Who I am
 
 ```typescript
 const moshe = {
@@ -36,7 +89,7 @@ My work spans learning management systems (LMS), content management systems (CMS
 - **Product:** requirements analysis, stakeholder coordination, implementation and production support.
 - **Infrastructure:** Docker, OpenShift, GitLab CI/CD, multi-environment deployments, troubleshooting and ongoing maintenance.
 
-## 02 / tech & tools
+## Tech & tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,py,java,cs,dart&amp;theme=dark&amp;perline=12" alt="Languages" height="38" />
@@ -76,33 +129,16 @@ Docker · OpenShift · GitLab CI/CD · GitHub Actions · Linux · Git · Render 
 
 Google Gemini SDK · Tesseract OCR · PyMuPDF · Playwright · Vitest · pytest · JUnit 5
 
-## 03 / selected work
-
-<p align="center">
-  <a href="https://github.com/moshecc/Recipe-Management-Formulation-Platform">
-    <img src="./assets/recipe-logo-contrast.png" alt="My Recipe Book — original logo on opaque white background" width="210" height="174" />
-  </a>
-</p>
-
-### My Recipe Book
-
-Recipe management & formulation platform.
-
-Create, organize and discover recipes in a responsive application with authentication, cloud storage, image uploads and external API integrations.
-
-`React` · `Firebase` · `Material UI`
-
-[Open application](https://fascinating-parfait-964ca2.netlify.app/main) · [Source code](https://github.com/moshecc/Recipe-Management-Formulation-Platform)
 
 ---
 
-## 04 / education
+## Education
 
 **Practical Software Engineering**  
 ORT Singalovski, Tel Aviv
 
-## 05 / connect
+## Contact
 
 [LinkedIn](https://linkedin.com/in/moshe-cohen-07680b2b0) · [GitHub activity](https://github.com/moshecc#js-contribution-activity)
 
-<!-- Header inspired by GitSkins Plain Terminal: https://www.gitskins.com/templates/plain-terminal. whoami adapted from Not Your Average README. -->
+<p align="center"><sub>Layout adapted from <a href="https://www.gitskins.com/templates/front-page">Front Page</a> by GitSkins.</sub></p>
